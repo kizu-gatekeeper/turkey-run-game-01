@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Escape! — a turkey escape game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e1a08;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap {
+    width: 960px;
+    max-width: 100vw;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #ffb347;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+  }
+  .note {
+    color: #ffe9b0;
+    text-align: center;
+    font-size: 14px;
+    margin: 10px 0 0;
+  }
+  .note b { color: #ffcf3f; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <p class="note"><b>GOBBLE ESCAPE!</b> — Space / ↑ / click to jump, ↓ to slide, ← → to pace, P to pause, M to mute. Reach 1200 m and Tom is free.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
